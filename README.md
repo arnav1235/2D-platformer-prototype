@@ -10,7 +10,7 @@ A 2D pixel-art action-platformer prototype built in **Godot 4**, featuring a pla
 
 ## Controls
 - **Move:** `A` / `D` or `Left` / `Right`
-- **Jump:** `Space` *(update if different)*
+- **Jump:** `Space` 
 - **Dash:** *shift*
 - **Teleport:** *press 'T'*
 - **Attack / Combo:** *left click, spam left click for attack combo*
