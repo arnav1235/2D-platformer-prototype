@@ -23,11 +23,6 @@ A 2D pixel-art action-platformer prototype built in **Godot 4**, featuring a pla
   2. Open **Godot 4** and import `project.godot`.
   3. Press `F5` (or click **Run Project**) to play.
 
-## Roadmap / WIP
-- Expand beyond the first biome and add more enemy/boss patterns.
-- Refine animations, audio/SFX, and level flow.
-- Fix known prototype bugs and polish balance.
-
 ## Credits
 - Built with [Godot Engine](https://godotengine.org/).
 
